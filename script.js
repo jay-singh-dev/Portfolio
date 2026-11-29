@@ -7,23 +7,14 @@ const CV_URL = ""; // e.g. "Jay-Singh-CV.pdf" (put the PDF next to index.html)
 
 // Add projects here. Each one becomes a card automatically.
 // When the list has at least one project, the "Coming Soon" box hides.
-const PROJECTS = [
-  {
-    name: "Calculator",
-    description: "A simple calculator built using HTML, CSS and JavaScript.",
-    image: "images/calc.png",
-    tech: ["HTML", "CSS", "JavaScript"],
-    github: " https://jay-singh-dev.github.io/calculator/",
-    demo: " https://jay-singh-dev.github.io/calculator/"
-  },
-];
+
 const PROJECTS = [
   {
     name: "ID Card Generator",
     description: "A ID Card Generator built using HTML, CSS and JavaScript.",
     image: "JS-ID-Card.png",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: " https://jay-singh-dev.github.io/calculator/",
+    github: " ",
     demo: "https://jay-singh-dev.github.io/Portfolio/"
 },
 ];
