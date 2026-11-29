@@ -17,7 +17,16 @@ const PROJECTS = [
     demo: " https://jay-singh-dev.github.io/calculator/"
   },
 ];
-
+const PROJECTS = [
+  {
+    name: "ID Card Generator",
+    description: "A ID Card Generator built using HTML, CSS and JavaScript.",
+    image: "JS-ID-Card.png",
+    tech: ["HTML", "CSS", "JavaScript"],
+    github: " https://jay-singh-dev.github.io/calculator/",
+    demo: "https://jay-singh-dev.github.io/Portfolio/"
+},
+];
 const TYPING_WORDS = ["Web Developer", "Programmer", "Tech Enthusiast"];
 
 /* ========================================================= */
