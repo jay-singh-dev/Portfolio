@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jay Singh | Aspiring Web Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Jay Singh, a B.Tech student and aspiring web developer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ NAVBAR ============ -->
+    <header class="header" id="header">
+      <div class="container nav">
+        <a href="#home" class="logo" aria-label="Home">JS</a>
+        <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
+          <ul>
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Switch to dark mode"
+          >
+            <i class="fa-solid fa-moon" id="theme-icon"></i>
+          </button>
+          <button
+            class="icon-btn menu-btn"
+            id="menu-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <i class="fa-solid fa-bars" id="menu-icon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HOME ============ -->
+      <section class="hero" id="home">
+        <span class="blob blob-1" aria-hidden="true"></span>
+        <span class="blob blob-2" aria-hidden="true"></span>
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1>Hi, I'm Jay Singh</h1>
+            <h2 class="role">Aspiring Web Developer</h2>
+            <p class="typing-line">
+              I'm a <span class="typing" id="typing"></span
+              ><span class="cursor" aria-hidden="true">|</span>
+            </p>
+            <p class="intro">
+              I'm a B.Tech student passionate about web development and
+              technology. I enjoy building creative, responsive and
+              user-friendly websites while continuously learning new skills.
+            </p>
+            <div class="btn-row">
+              <!-- Set your CV file name in script.js (CV_URL) -->
+              <a href="#" class="btn btn-primary" id="cv-btn"
+                ><i class="fa-solid fa-download"></i> Download Resume</a
+              >
+              <a href="#projects" class="btn btn-outline">View Projects</a>
+            </div>
+            <div class="socials">
+              <a
+                href="#"
+                data-social="github"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                href="#"
+                data-social="linkedin"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="mailto:jaysingh731732@gmail.com" aria-label="Email"
+                ><i class="fa-solid fa-envelope"></i
+              ></a>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <div class="photo-frame">
+              <!-- To change the photo, replace profile.jpg in this folder -->
+              <img src="profile.jpg" alt="Jay Singh" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head reveal"><h2>About Me</h2></div>
+          <div class="about-grid reveal">
+            <div class="about-text">
+              <p>
+                I'm Jay Singh, a B.Tech student at SR Institute of Management
+                &amp; Technology, Lucknow. I'm interested in programming and web
+                development, and I enjoy turning ideas into clean, responsive
+                websites.
+              </p>
+              <p>
+                I'm always learning new technologies and improving my skills
+                through practice. I'm looking for opportunities to grow as a
+                developer and build projects that are useful and easy to use.
+              </p>
+            </div>
+            <ul class="about-points">
+              <li class="card">
+                <i class="fa-solid fa-code"></i>
+                <div>
+                  <h3>Programming</h3>
+                  <p>Writing clear, logical code.</p>
+                </div>
+              </li>
+              <li class="card">
+                <i class="fa-solid fa-globe"></i>
+                <div>
+                  <h3>Web Development</h3>
+                  <p>Responsive, user-friendly websites.</p>
+                </div>
+              </li>
+              <li class="card">
+                <i class="fa-solid fa-book-open"></i>
+                <div>
+                  <h3>Continuous Learning</h3>
+                  <p>Exploring new technologies.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION ============ -->
+      <section class="section alt" id="education">
+        <div class="container">
+          <div class="section-head reveal"><h2>Education</h2></div>
+          <div class="timeline">
+            <!-- Copy this block to add more entries -->
+            <div class="timeline-item reveal">
+              <span class="timeline-dot"
+                ><i class="fa-solid fa-graduation-cap"></i
+              ></span>
+              <div class="card">
+                <span class="badge">Pursuing</span>
+                <h3>Bachelor of Technology (B.Tech)</h3>
+                <h4>SR Institute of Management &amp; Technology, Lucknow</h4>
+                <p>
+                  <strong>Branch:</strong>
+                  <span class="todo">Computer Science</span>
+                </p>
+                <p>
+                  <strong>Specialization:</strong>
+                  <span class="todo"
+                    >Artificial Intelligence & Machine Learning</span
+                  >
+                </p>
+                <p>
+                  <strong>Current year:</strong>
+                  <span class="todo">2nd year</span>
+                </p>
+                <p>
+                  <strong>Passing year:</strong>
+                  <span class="todo">2029</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Skills</h2>
+            <p>Languages and technologies I'm learning and working with.</p>
+          </div>
+          <div class="grid grid-3 skills-grid">
+            <div class="card skill reveal">
+              <i class="fa-brands fa-html5" style="color: #e34f26"></i>
+              <h3>HTML</h3>
+            </div>
+            <div class="card skill reveal">
+              <i class="fa-brands fa-css3-alt" style="color: #1572b6"></i>
+              <h3>CSS</h3>
+            </div>
+            <div class="card skill reveal">
+              <i class="fa-brands fa-java" style="color: #d9531e"></i>
+              <h3>Java</h3>
+            </div>
+            <div class="card skill reveal">
+              <i class="fa-solid fa-c" style="color: #5a6cc4"></i>
+              <h3>C</h3>
+            </div>
+            <div class="card skill reveal">
+              <i class="fa-brands fa-python" style="color: #3776ab"></i>
+              <h3>Python (Basic)</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="section alt" id="projects">
+        <div class="container">
+          <div class="section-head reveal"><h2>Projects</h2></div>
+          <!-- Cards are generated by script.js from the PROJECTS list. Add yours there. -->
+          <div class="grid grid-3" id="project-grid"></div>
+          <div class="coming-soon reveal" id="projects-empty">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Projects Coming Soon</h3>
+            <p>
+              I'm working on my first projects. Check back soon, or follow my
+              progress on GitHub.
+            </p>
+            <a
+              href="#"
+              data-social="github"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline btn-sm"
+              ><i class="fa-brands fa-github"></i> Visit GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Let's Connect</h2>
+            <p>
+              Interested in working together or just want to say hello? Reach
+              out.
+            </p>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <a
+                class="card contact-item"
+                href="mailto:jaysingh731732@gmail.com"
+                ><i class="fa-solid fa-envelope"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p>jaysingh731732@gmail.com</p>
+                </div></a
+              >
+              <a
+                class="card contact-item"
+                href="#"
+                data-social="linkedin"
+                target="_blank"
+                rel="noopener"
+                ><i class="fa-brands fa-linkedin-in"></i>
+                <div>
+                  <h3>LinkedIn</h3>
+                  <p>Link coming soon</p>
+                </div></a
+              >
+              <a
+                class="card contact-item"
+                href="#"
+                data-social="github"
+                target="_blank"
+                rel="noopener"
+                ><i class="fa-brands fa-github"></i>
+                <div>
+                  <h3>GitHub</h3>
+                  <p>Link coming soon</p>
+                </div></a
+              >
+            </div>
+            <form class="card form reveal" id="contact-form" novalidate>
+              <div class="field">
+                <label for="name">Name</label
+                ><input
+                  type="text"
+                  id="name"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="email">Email</label
+                ><input
+                  type="email"
+                  id="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="subject">Subject</label
+                ><input
+                  type="text"
+                  id="subject"
+                  placeholder="What is this about?"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="message">Message</label
+                ><textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Write your message..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+              <p class="form-note">
+                <i class="fa-solid fa-circle-info"></i> This site has no
+                backend, so nothing is sent from here. After validation, your
+                email app opens with the message ready to send.
+              </p>
+              <p
+                class="form-status"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year">2026</span> Jay Singh</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#home">Home</a><a href="#about">About</a
+          ><a href="#education">Education</a><a href="#skills">Skills</a
+          ><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="socials">
+          <a
+            href="#"
+            data-social="github"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="#"
+            data-social="linkedin"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin-in"></i
+          ></a>
+          <a href="mailto:jaysingh731732@gmail.com" aria-label="Email"
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
