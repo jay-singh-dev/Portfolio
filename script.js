@@ -13,7 +13,7 @@ const PROJECTS = [
     description: "A simple calculator built using HTML, CSS and JavaScript.",
     image: "calc.png",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "YOUR_CALCULATOR_GITHUB_LINK",
+    github: " https://jay-singh-dev.github.io/calculator/",
     demo: " https://jay-singh-dev.github.io/calculator/"
   },
 ];
