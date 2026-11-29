@@ -14,7 +14,7 @@ const PROJECTS = [
     image: "calc.png",
     tech: ["HTML", "CSS", "JavaScript"],
     github: "YOUR_CALCULATOR_GITHUB_LINK",
-    demo: "YOUR_CALCULATOR_LIVE_LINK"
+    demo: " https://jay-singh-dev.github.io/Portfolio/"
   },
 ];
 
