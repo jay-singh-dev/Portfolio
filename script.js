@@ -8,15 +8,14 @@ const CV_URL = ""; // e.g. "Jay-Singh-CV.pdf" (put the PDF next to index.html)
 // Add projects here. Each one becomes a card automatically.
 // When the list has at least one project, the "Coming Soon" box hides.
 const PROJECTS = [
-  /* Example (copy, remove the comment marks, and fill in):
   {
-    name: "My First Project",
-    description: "A short description of what it does.",
-    image: "images/project1.png",          // optional
+    name: "Calculator",
+    description: "A simple calculator built using HTML, CSS and JavaScript.",
+    image: "calc.png",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/your-username/repo",
-    demo: "https://your-username.github.io/repo"
-  }, */
+    github: "YOUR_CALCULATOR_GITHUB_LINK",
+    demo: "YOUR_CALCULATOR_LIVE_LINK"
+  },
 ];
 
 const TYPING_WORDS = ["Web Developer", "Programmer", "Tech Enthusiast"];
