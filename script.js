@@ -14,7 +14,7 @@ const PROJECTS = [
     image: "calc.png",
     tech: ["HTML", "CSS", "JavaScript"],
     github: "YOUR_CALCULATOR_GITHUB_LINK",
-    demo: "https://jay-singh-dev.github.io/calculator/"
+    demo: "https://dazzling-bavarois-3acb5c.netlify.app"
   },
   {
     name: "Rock Paper Scissors",
