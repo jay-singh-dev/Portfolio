@@ -32,6 +32,14 @@ const PROJECTS = [
     github: "YOUR_ID_CARD_GITHUB_LINK",
     demo: "https://incomparable-puffpuff-b51bb6.netlify.app"
   },
+{
+  name: "AI Resume Analyzer",
+  description: "An AI-inspired resume analyzer that checks skills, keywords and resume relevance against a job description.",
+  image: "resume-analyzer.png",
+  tech: ["HTML", "CSS", "JavaScript"],
+  github: "YOUR_RESUME_ANALYZER_GITHUB_LINK",
+  demo: "https://dreamy-druid-f5c35c.netlify.app"
+},
 ];
 
 const TYPING_WORDS = ["Web Developer", "Programmer", "Tech Enthusiast"];
