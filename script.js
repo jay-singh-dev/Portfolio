@@ -11,10 +11,26 @@ const PROJECTS = [
   {
     name: "Calculator",
     description: "A simple calculator built using HTML, CSS and JavaScript.",
-    image: "images/calc.png",
+    image: "calc.png",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: " https://jay-singh-dev.github.io/calculator/",
-    demo: " https://jay-singh-dev.github.io/calculator/"
+    github: "YOUR_CALCULATOR_GITHUB_LINK",
+    demo: "https://jay-singh-dev.github.io/calculator/"
+  },
+  {
+    name: "Rock Paper Scissors",
+    description: "An interactive Rock Paper Scissors game built using HTML, CSS and JavaScript.",
+    image: "rps.png",
+    tech: ["HTML", "CSS", "JavaScript"],
+    github: "YOUR_ROCK_PAPER_SCISSORS_GITHUB_LINK",
+    demo: "YOUR_ROCK_PAPER_SCISSORS_LIVE_LINK"
+  },
+  {
+    name: "ID Card Generator",
+    description: "A custom ID Card Generator built using HTML, CSS and JavaScript.",
+    image: "JS-ID-card.png",
+    tech: ["HTML", "CSS", "JavaScript"],
+    github: "YOUR_ID_CARD_GITHUB_LINK",
+    demo: "YOUR_ID_CARD_LIVE_LINK"
   },
 ];
 
