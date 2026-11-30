@@ -30,7 +30,7 @@ const PROJECTS = [
     image: "JS-ID-card.png",
     tech: ["HTML", "CSS", "JavaScript"],
     github: "YOUR_ID_CARD_GITHUB_LINK",
-    demo: "YOUR_ID_CARD_LIVE_LINK"
+    demo: "https://jay-singh-dev.github.io/ID-card-generator/"
   },
 ];
 
