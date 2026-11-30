@@ -513,9 +513,11 @@ img {
   height: 100%;
   object-fit: contain;
    transition: transform 0.3s ease;
+   position: relative;
 }
 .project:hover .project-img img{
-   transform: scale(1.25)
+   transform: scale(1.35)
+   z-index: 10;
 }
 }
 .project-body {
