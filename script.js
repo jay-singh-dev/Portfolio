@@ -3,7 +3,7 @@
    ========================================================= */
 const GITHUB_URL = ""; // e.g. "https://github.com/your-username"
 const LINKEDIN_URL = ""; // e.g. "https://www.linkedin.com/in/your-profile"
-const CV_URL = ""; // e.g. "Jay-Singh-CV.pdf" (put the PDF next to index.html)
+const CV_URL = "resume.pdf"; // e.g. "Jay-Singh-CV.pdf" (put the PDF next to index.html)
 
 // Add projects here. Each one becomes a card automatically.
 // When the list has at least one project, the "Coming Soon" box hides.
