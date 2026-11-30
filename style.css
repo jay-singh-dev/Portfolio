@@ -491,6 +491,7 @@ img {
 /* Projects */
 .project {
   padding: 0;
+   overflow: hidden;
 }
 .project-img {
   height: 180px;
