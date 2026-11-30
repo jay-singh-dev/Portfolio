@@ -29,7 +29,7 @@ const PROJECTS = [
     description: "A custom ID Card Generator built using HTML, CSS and JavaScript.",
     image: "JS-ID-Card.png",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "YOUR_ID_CARD_GITHUB_LINK",
+    github: "https://github.com/jay-singh-dev/ID-card-generator",
     demo: "https://incomparable-puffpuff-b51bb6.netlify.app"
   },
 {
