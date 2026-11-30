@@ -22,7 +22,7 @@ const PROJECTS = [
     image: "RPS.png",
     tech: ["HTML", "CSS", "JavaScript"],
     github: "YOUR_ROCK_PAPER_SCISSORS_GITHUB_LINK",
-    demo: " https://jay-singh-dev.github.io/Games/"
+    demo: "https://jay-singh-dev.github.io/Games/"
   },
   {
     name: "ID Card Generator",
