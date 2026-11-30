@@ -40,6 +40,14 @@ const PROJECTS = [
   github: "YOUR_RESUME_ANALYZER_GITHUB_LINK",
   demo: "https://dreamy-druid-f5c35c.netlify.app"
 },
+{
+  name: "Weather Detector",
+  description: "A weather app that shows real-time weather conditions, temperature and humidity for any city.",
+  image: "weather.png",
+  tech: ["HTML", "CSS", "JavaScript", "Weather API"],
+  github: "YOUR_WEATHER_GITHUB_LINK",
+  demo: "https://aquamarine-yeot-71af85.netlify.app"
+},
 ];
 
 const TYPING_WORDS = ["Web Developer", "Programmer", "Tech Enthusiast"];
