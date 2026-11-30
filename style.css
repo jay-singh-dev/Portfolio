@@ -491,7 +491,6 @@ img {
 /* Projects */
 .project {
   padding: 0;
-  overflow: hidden;
 }
 .project-img {
   height: 180px;
@@ -513,6 +512,11 @@ img {
   width: 100%;
   height: 100%;
   object-fit: contain;
+   transition: transform 0.3s ease;
+}
+.project:hover .project-img img{
+   transform: scale(1.25)
+}
 }
 .project-body {
   padding: 1.4rem 1.6rem 1.6rem;
