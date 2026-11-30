@@ -19,10 +19,10 @@ const PROJECTS = [
   {
     name: "Rock Paper Scissors",
     description: "An interactive Rock Paper Scissors game built using HTML, CSS and JavaScript.",
-    image: "rps.png",
+    image: "RPS.png",
     tech: ["HTML", "CSS", "JavaScript"],
     github: "YOUR_ROCK_PAPER_SCISSORS_GITHUB_LINK",
-    demo: "YOUR_ROCK_PAPER_SCISSORS_LIVE_LINK"
+    demo: " https://jay-singh-dev.github.io/Games/"
   },
   {
     name: "ID Card Generator",
