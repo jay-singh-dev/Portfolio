@@ -135,24 +135,24 @@ window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
 /* ---------- 4. SOCIAL LINKS + CV BUTTON ---------- */
-const socialUrls = { github: GITHUB_URL, linkedin: LINKEDIN_URL };
+/* SOCIAL LINKS */
+
+const socialUrls = {
+    github: GITHUB_URL,
+    linkedin: LINKEDIN_URL
+};
+
 document.querySelectorAll("[data-social]").forEach((link) => {
-  const key = link.dataset.social;
-  const url = socialUrls[key];
-  if (url) {
-    link.href = url;
-    const p = link.querySelector("p");
-    if (p) p.textContent = url.replace(/^https?:\/\/(www\.)?/, "");
-  } else {
-    link.removeAttribute("target");
-    link.addEventListener("click", (e) => {
-      e.preventDefault();
-      showToast(
-        (key === "github" ? "GitHub" : "LinkedIn") +
-          " link will be added soon.",
-      );
-    });
-  }
+
+    const key = link.dataset.social;
+    const url = socialUrls[key];
+
+    if (url) {
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+    }
+
 });
 
 const cvBtn = $("cv-btn");
