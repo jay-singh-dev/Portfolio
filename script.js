@@ -1,8 +1,8 @@
 /* =========================================================
    EDIT THIS SECTION: your links, CV and projects
    ========================================================= */
-const GITHUB_URL = ""; // e.g. "https://github.com/your-username"
-const LINKEDIN_URL = ""; // e.g. "https://www.linkedin.com/in/your-profile"
+const GITHUB_URL = "https://github.com/jay-singh-dev/Portfolio"; // e.g. "https://github.com/your-username"
+const LINKEDIN_URL = "https://www.linkedin.com/in/jay-singh-419a20425?utm_source=share_via&utm_content=profile&utm_medium=member_android"; // e.g. "https://www.linkedin.com/in/your-profile"
 const CV_URL = "resume.pdf"; // e.g. "Jay-Singh-CV.pdf" (put the PDF next to index.html)
 
 // Add projects here. Each one becomes a card automatically.
