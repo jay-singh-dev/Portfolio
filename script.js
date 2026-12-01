@@ -21,7 +21,7 @@ const PROJECTS = [
     description: "An interactive Rock Paper Scissors game built using HTML, CSS and JavaScript.",
     image: "RPS.png",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "YOUR_ROCK_PAPER_SCISSORS_GITHUB_LINK",
+    github: "https://github.com/jay-singh-dev/Games",
     demo: "https://jay-singh-dev.github.io/Games/"
   },
   {
